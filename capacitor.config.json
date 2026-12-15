@@ -1,0 +1,9 @@
+{
+  "appId": "com.techcorner.zentaraadventure",
+  "appName": "Zentara Adventure",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
